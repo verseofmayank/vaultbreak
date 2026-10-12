@@ -59,27 +59,27 @@ pip install requests python-nmap pandas beautifulsoup4 fpdf2 colorama
 
 **Basic scan:**
 ```bash
-python vaultbreak.py https://target.com
+python vault.py https://target.com
 ```
 
 **With crawl depth and severity filter:**
 ```bash
-python vaultbreak.py https://target.com --max-depth 3 --severity-threshold 5.0
+python vault.py https://target.com --max-depth 3 --severity-threshold 5.0
 ```
 
 **HTTP Basic Auth:**
 ```bash
-python vaultbreak.py https://target.com --auth-type basic --username admin --password secret
+python vault.py https://target.com --auth-type basic --username admin --password secret
 ```
 
 **Form-based login:**
 ```bash
-python vaultbreak.py https://target.com --auth-type form --username admin --password secret --login-url https://target.com/login
+python vault.py https://target.com --auth-type form --username admin --password secret --login-url https://target.com/login
 ```
 
 **Custom report names:**
 ```bash
-python vaultbreak.py https://target.com --csv-report my_report.csv --pdf-report my_report.pdf
+python vault.py https://target.com --csv-report my_report.csv --pdf-report my_report.pdf
 ```
 
 ---

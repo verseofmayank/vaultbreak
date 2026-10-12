@@ -1,0 +1,6 @@
+requests
+python-nmap
+pandas
+beautifulsoup4
+fpdf2
+colorama
